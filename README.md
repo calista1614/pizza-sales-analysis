@@ -30,3 +30,14 @@ Dataset used: `pizza_sales.csv`
 4. Creating interactive dashboards and visualizations.
 
 -> This project helps businesses optimize their **menu, sales strategy, and customer engagement** using data-driven decisions.
+
+pizza-sales-analysis/
+  ─ datasets
+      > pizza_raw_data.csv       # Original raw dataset
+      > pizza_cleaned_data.csv   # Cleaned dataset after preprocessing
+ ─ queries
+      > pizza_sales_queries.sql  # SQL queries used for analysis
+      >pizza_sales_dashboard.pbix     # Power BI dashboard file
+ ─README.md
+      > LICENSE
+

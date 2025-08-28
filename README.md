@@ -41,3 +41,15 @@ pizza-sales-analysis/
  ─README.md
       > LICENSE
 
+Key Features
+
+1.Data cleaning and preprocessing of raw sales data
+2.SQL queries for trend and KPI analysis
+3.Power BI dashboard for visualization and insights
+
+ Tools & Technologies
+
+1.SQL
+2.Microsoft Excel
+3.Power BI
+
